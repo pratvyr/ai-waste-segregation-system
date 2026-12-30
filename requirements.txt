@@ -1,0 +1,5 @@
+numpy>=1.26
+opencv-python>=4.8
+pyserial>=3.5
+# Install the TensorFlow Lite runtime appropriate for your platform, e.g.
+# tflite-runtime on Raspberry Pi / Linux. Full tensorflow also works.

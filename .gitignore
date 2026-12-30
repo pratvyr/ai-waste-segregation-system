@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+models/
+data/raw/
+*.tflite
+.DS_Store
